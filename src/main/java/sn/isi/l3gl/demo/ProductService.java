@@ -23,7 +23,7 @@ public class ProductService {
   /*public List<Product> listProducts() {
         return product.findAll();
     }*/
- public Product createRandomProduct() {
+ /*public Product createRandomProduct() {
         Random random = new Random();
 
         String[] names = {"Souris", "Clavier", "Ecran", "USB", "Disque Dur"};
@@ -36,8 +36,8 @@ public class ProductService {
 
         Product p = new Product(name, description, price, quantity);
         return product.save(p);
-    }
-/*
+    }*/
+
    public Product updateQuantity(Long id, Integer quantity) {
         Product p = product.findById(id)
                 .orElseThrow(() -> new RuntimeException("Product not found"));
@@ -45,7 +45,7 @@ public class ProductService {
         p.setQuantity(quantity);
         return product.save(p);
     }
-
+/*
    public long countLowStockProducts() {
         return product.countByQuantityLessThanEqual(5);
     }*/

@@ -20,14 +20,14 @@ public class ProductController {
    public ResponseEntity<List<Product>> listProducts() {
         return ResponseEntity.ok(productService.listProducts());
     }*/
- @PostMapping("/random")
+/* @PostMapping("/random")
     public ResponseEntity<Product> createRandomProduct() {
         return new ResponseEntity<>(
                 productService.createRandomProduct(),
                 HttpStatus.CREATED);
     }
+*/
 
-/*
 @PutMapping("/{id}")
     public ResponseEntity<Product> updateQuantity(
             @PathVariable Long id,
@@ -36,7 +36,7 @@ public class ProductController {
         return ResponseEntity.ok(
                 productService.updateQuantity(id, quantity));
     }
-
+/*
     @GetMapping("/low-stock")
     public ResponseEntity<Long> countLowStockProducts() {
         return ResponseEntity.ok(productService.countLowStockProducts());
