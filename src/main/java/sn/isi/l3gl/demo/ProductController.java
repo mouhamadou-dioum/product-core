@@ -28,17 +28,17 @@ public class ProductController {
     }
 */
 
-@PutMapping("/{id}")
+/*@PutMapping("/{id}")
     public ResponseEntity<Product> updateQuantity(
             @PathVariable Long id,
             @RequestParam Integer quantity) {
 
         return ResponseEntity.ok(
                 productService.updateQuantity(id, quantity));
-    }
-/*
+    }*/
+
     @GetMapping("/low-stock")
     public ResponseEntity<Long> countLowStockProducts() {
         return ResponseEntity.ok(productService.countLowStockProducts());
-    }*/
+    }
 }

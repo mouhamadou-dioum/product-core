@@ -38,15 +38,15 @@ public class ProductService {
         return product.save(p);
     }*/
 
-   public Product updateQuantity(Long id, Integer quantity) {
+  /* public Product updateQuantity(Long id, Integer quantity) {
         Product p = product.findById(id)
                 .orElseThrow(() -> new RuntimeException("Product not found"));
 
         p.setQuantity(quantity);
         return product.save(p);
-    }
-/*
+    }*/
+
    public long countLowStockProducts() {
         return product.countByQuantityLessThanEqual(5);
-    }*/
+    }
 }
