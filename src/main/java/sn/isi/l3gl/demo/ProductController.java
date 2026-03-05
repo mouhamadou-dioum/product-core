@@ -16,18 +16,18 @@ public class ProductController {
         this.productService = productService;
     }
 
-  @GetMapping
+ /* @GetMapping
    public ResponseEntity<List<Product>> listProducts() {
         return ResponseEntity.ok(productService.listProducts());
-    }
- /*@PostMapping("/random")
+    }*/
+ @PostMapping("/random")
     public ResponseEntity<Product> createRandomProduct() {
         return new ResponseEntity<>(
                 productService.createRandomProduct(),
                 HttpStatus.CREATED);
     }
 
-
+/*
 @PutMapping("/{id}")
     public ResponseEntity<Product> updateQuantity(
             @PathVariable Long id,
